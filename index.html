@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>前往商店…</title>
+<style>body{font-family:system-ui,"Microsoft JhengHei",sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;color:#6b7280;background:#f6f7fb;text-align:center}</style>
+</head><body><div id="m">前往商店中…</div>
+<script>
+// 固定網址的轉址頁：讀 target.txt（目前的網站網址），把路徑和 ?t= 等參數原樣帶過去。
+// 例：/c.html?t=abc → 目前網址/c.html?t=abc
+(async () => {
+  const m = document.getElementById('m');
+  try {
+    const base = '';   // 網站在網域根目錄（組織網站 xxx.github.io）
+    const target = (await (await fetch(base + '/target.txt?' + Date.now(), { cache: 'no-store' })).text()).trim().replace(/\/$/, '');
+    if (!/^https:\/\//.test(target)) throw 0;
+    let rest = location.pathname.slice(base.length) || '/';
+    if (rest === '/index.html' || rest === '/404.html') rest = '/';
+    location.replace(target + rest + location.search + location.hash);
+  } catch (e) { m.textContent = '商店暫時沒有開，請稍後再試。'; }
+})();
+</script></body></html>
