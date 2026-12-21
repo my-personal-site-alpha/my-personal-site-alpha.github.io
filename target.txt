@@ -1,1 +1,1 @@
-https://liberty-buf-property-plugin.trycloudflare.com
+https://api.trycloudflare.com
