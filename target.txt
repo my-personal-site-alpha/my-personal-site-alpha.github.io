@@ -1,1 +1,1 @@
-https://tin-les-brick-findarticles.trycloudflare.com
+https://api.trycloudflare.com
