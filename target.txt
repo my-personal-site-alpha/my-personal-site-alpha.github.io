@@ -1,1 +1,1 @@
-https://annie-converter-accept-presidential.trycloudflare.com
+https://api.trycloudflare.com
