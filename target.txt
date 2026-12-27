@@ -1,1 +1,1 @@
-https://instructor-hall-statutes-drivers.trycloudflare.com
+https://api.trycloudflare.com
